@@ -40,7 +40,7 @@ Now the client is ready to use, you can fetch the account data with a `STA` requ
 
 ## SOCKS
 
-If you bank allows requests only from a specific IP address (eg your server machine), it is convenient to use a SOCKS proxy so that you can send requests from your local machine during initialization / testing.
+If your bank allows requests only from a specific IP address (eg your server machine), it is convenient to use a SOCKS proxy so that you can send requests from your local machine during initialization / testing.
 
     ssh -D localhost:55555  user@yourserver
 
